@@ -1,0 +1,9 @@
+user-theme@gnome-shell-extensions.gcampax.github.com
+clipboard-history@alexsaveau.dev
+smile-extension@mijorus.it
+carmenta@szymonwilczek.dev
+pano@elhan.io
+Bluetooth-Battery-Meter@maniacx.github.com
+unlockDialogBackground@sun.wxg@gmail.com
+InternetSpeedMeter@alshakib.dev
+touchpad-gesture-customization@coooolapps.com

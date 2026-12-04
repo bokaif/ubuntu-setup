@@ -1,0 +1,7 @@
+{
+  "uuid": "spotify-lyrics-bar@local",
+  "name": "Spotify Lyrics Bar",
+  "description": "Minimal top-left Spotify track and single-line synced lyrics widget.",
+  "shell-version": ["45", "46", "47"],
+  "version": 1
+}

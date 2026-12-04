@@ -1,0 +1,271 @@
+/* --- Top Bar Widget --- */
+.spotify-bar-button {
+  padding: 0 10px;
+}
+
+.spotify-bar-box {
+  spacing: 8px;
+}
+
+.spotify-track-label {
+  color: #9ba1b6;
+  font-size: 0.90em;
+  font-weight: 600;
+  max-width: 190px;
+}
+
+.spotify-sep-label {
+  color: rgba(255, 255, 255, 0.20);
+  font-size: 0.85em;
+}
+
+.spotify-lyric-label {
+  color: #f4f5f8;
+  font-size: 0.93em;
+  max-width: 540px;
+}
+
+/* --- Zero-Offset Symmetric Popover Frame --- */
+.spotify-player-popover {
+  -arrow-rise: 0px !important;
+  -arrow-base: 0px !important;
+  -boxpointer-gap: 0px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.spotify-player-popover .popup-menu-content {
+  background-color: #0e0f13 !important;
+  border-radius: 14px !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.65) !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.spotify-mini-player-item {
+  padding: 0 !important;
+  margin: 0 !important;
+  background-color: transparent !important;
+}
+
+.spotify-card-shell {
+  width: 268px;
+  padding: 15px 16px;
+}
+
+.spotify-view-box {
+  spacing: 13px;
+}
+
+/* --- Header: Album Art + Track/Artist + Sliders Trigger --- */
+.spotify-header-row {
+  spacing: 11px;
+}
+
+.spotify-art-bin {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  background-color: #1c1e26;
+}
+
+.spotify-art-fallback-icon {
+  icon-size: 20px;
+}
+
+.spotify-meta-box {
+  spacing: 2px;
+}
+
+.spotify-meta-title {
+  color: #ffffff;
+  font-size: 0.98em;
+  font-weight: 700;
+}
+
+.spotify-meta-artist {
+  color: #9ca3af;
+  font-size: 0.85em;
+}
+
+.spotify-icon-btn {
+  width: 26px;
+  height: 26px;
+  border-radius: 999px;
+  background-color: transparent;
+  transition-duration: 120ms;
+}
+
+.spotify-icon-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.spotify-icon-btn StIcon {
+  icon-size: 15px;
+}
+
+/* --- Slim Progress Scrubber --- */
+.spotify-scrubber-box {
+  spacing: 2px;
+}
+
+.spotify-progress-slider {
+  -barlevel-height: 3px;
+  -barlevel-background-color: rgba(255, 255, 255, 0.16);
+  -barlevel-active-background-color: #ffffff;
+  -barlevel-border-width: 0;
+  -slider-handle-radius: 4px;
+  color: #ffffff;
+  height: 12px;
+}
+
+.spotify-time-row {
+  padding: 0 1px;
+}
+
+.spotify-time-label {
+  color: #6b7280;
+  font-size: 0.72em;
+  font-feature-settings: "tnum";
+}
+
+/* --- Symmetric 2 — 1 — 2 Transport Row --- */
+.spotify-transport-row {
+  spacing: 16px;
+}
+
+.spotify-transport-wing {
+  spacing: 12px;
+}
+
+.spotify-transport-btn {
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  background-color: transparent;
+  transition-duration: 120ms;
+}
+
+.spotify-transport-btn:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.spotify-transport-btn:active {
+  background-color: rgba(255, 255, 255, 0.15);
+}
+
+.spotify-transport-btn StIcon {
+  icon-size: 16px;
+}
+
+.spotify-active-dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 999px;
+  background-color: #1ed760;
+  margin-top: 2px;
+}
+
+.spotify-inactive-dot {
+  width: 3px;
+  height: 3px;
+  background-color: transparent;
+  margin-top: 2px;
+}
+
+/* Centered Solid White Circular Play/Pause Button */
+.spotify-play-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  background-color: #ffffff;
+  transition-duration: 120ms;
+}
+
+.spotify-play-btn:hover {
+  background-color: #ededed;
+}
+
+.spotify-play-btn:active {
+  background-color: #d4d4d4;
+}
+
+.spotify-play-btn StIcon {
+  icon-size: 16px;
+}
+
+/* --- Card-less Minimal Settings View --- */
+.spotify-settings-view {
+  spacing: 0px;
+}
+
+.spotify-sub-header {
+  spacing: 8px;
+  padding-bottom: 9px;
+  margin-bottom: 2px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.spotify-sub-title {
+  color: #ffffff;
+  font-size: 0.90em;
+  font-weight: 700;
+}
+
+.spotify-setting-line {
+  padding: 9px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.spotify-setting-line-last {
+  padding: 9px 0 2px 0;
+}
+
+.spotify-setting-key {
+  color: #9ca3af;
+  font-size: 0.82em;
+}
+
+/* Frameless Inline Select Controls */
+.spotify-select-wrap {
+  spacing: 6px;
+}
+
+.spotify-chevron-btn {
+  padding: 1px 5px;
+  border-radius: 4px;
+  color: #6b7280;
+  font-size: 0.88em;
+  font-weight: 700;
+}
+
+.spotify-chevron-btn:hover {
+  color: #ffffff;
+  background-color: rgba(255, 255, 255, 0.07);
+}
+
+.spotify-select-val {
+  color: #f3f4f6;
+  font-size: 0.82em;
+  font-weight: 600;
+  min-width: 78px;
+  text-align: center;
+  font-feature-settings: "tnum";
+}
+
+.spotify-select-val:hover {
+  color: #1ed760;
+}
+
+.spotify-text-action {
+  color: #e5e7eb;
+  font-size: 0.82em;
+  font-weight: 600;
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+.spotify-text-action:hover {
+  color: #1ed760;
+}
